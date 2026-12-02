@@ -8,18 +8,6 @@ last_editor: Erik Hagen
 
 ---
 
-The architecture group's tasks for the framework and the generic architecture are issues in [samt-bu-architecture](https://github.com/samt-x/samt-bu-architecture/issues) and on the board [SAMT-BU rammeverk og generisk arkitektur](https://github.com/orgs/samt-x/projects/5) (Project 5). This page shows where the work stands.
-
-| View | Shows |
-|---|---|
-| [Board](https://github.com/orgs/samt-x/projects/5/views/2) | All tasks by status |
-| [By responsible](https://github.com/orgs/samt-x/projects/5/views/3) | The tasks grouped by who is responsible |
-| [Open tasks](https://github.com/orgs/samt-x/projects/5/views/4) | Open tasks in a table |
-| [My tasks](https://github.com/orgs/samt-x/projects/5/views/7) | Your tasks (requires login) |
-| [Timeline](https://github.com/orgs/samt-x/projects/5/views/8) | GitHub's own timeline, without dependencies |
-
-## Timeline
-
-All tasks on the board, with arrows showing which tasks wait for each other. What has happened is dark. Missing dates are calculated and dashed. The chart is generated from the board every hour. How to read it, and how a task gets into it: see [Timeline](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/tidslinje/) in task management.
+The timeline shows the architecture group's tasks on the board [SAMT-BU rammeverk og generisk arkitektur](https://github.com/orgs/samt-x/projects/5), with arrows showing which tasks wait for each other. It is generated from GitHub as the master and updated continuously (with a delay of up to about an hour). How to read the chart: see [Timeline](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/tidslinje/) in task management.
 
 {{< inline-svg "project-5-en.svg" "/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/tidslinje" >}}
